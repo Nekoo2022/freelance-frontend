@@ -1,0 +1,4 @@
+mutation CreateGig($data: CreateGigInput!) {
+  CreateGig(data: $data)
+}
+

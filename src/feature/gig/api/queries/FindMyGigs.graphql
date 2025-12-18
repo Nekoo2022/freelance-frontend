@@ -1,0 +1,5 @@
+query FindMyGigs {
+  FindMyGig {
+    ...GigFull
+  }
+}

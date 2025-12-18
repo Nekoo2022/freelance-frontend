@@ -1,0 +1,28 @@
+query FindMyProfile {
+  FindMyProfile {
+    id
+    email
+    username
+    name
+    avatarUrl
+    phoneNumber
+    description
+    emailVerified
+    phoneVerified
+    role
+    status
+    balance
+    country
+    city
+    locale
+    rating
+    completedJobs
+    online
+    lastSeenAt
+    createdAt
+    updatedAt
+    favoriteGigs {
+      gigId
+    }
+  }
+}

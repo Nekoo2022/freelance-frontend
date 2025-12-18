@@ -1,0 +1,4 @@
+mutation DeleteGig($gigId: String!) {
+  DeleteGig(gigId: $gigId)
+}
+

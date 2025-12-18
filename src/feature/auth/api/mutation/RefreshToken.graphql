@@ -1,0 +1,16 @@
+mutation RefreshToken($refreshToken: String!) {
+  RefreshToken(refreshToken: $refreshToken) {
+    accessToken
+    refreshToken
+    user {
+      id
+      email
+      username
+      name
+      avatarUrl
+      role
+      status
+    }
+  }
+}
+

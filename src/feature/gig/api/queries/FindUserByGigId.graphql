@@ -1,0 +1,25 @@
+query FindUserByGigId($gigId: String!) {
+  FindUserByGigId(gigId: $gigId) {
+    id
+    email
+    username
+    name
+    avatarUrl
+    phoneNumber
+    description
+    emailVerified
+    phoneVerified
+    role
+    status
+    balance
+    country
+    city
+    locale
+    rating
+    completedJobs
+    online
+    lastSeenAt
+    createdAt
+    updatedAt
+  }
+}

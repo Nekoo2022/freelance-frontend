@@ -1,0 +1,19 @@
+fragment GigFull on GigModel {
+  id
+  title
+  description
+  price
+  deliveryTime
+  imageUrl
+  status
+  authorId
+  categoryId
+  rating
+  completedOrders
+  views
+  favoritesCount
+  isFeatured
+  createdAt
+  updatedAt
+  requirements
+}

@@ -1,0 +1,16 @@
+mutation Register($data: CreateUserInput!) {
+  Register(data: $data) {
+    accessToken
+    refreshToken
+    user {
+      id
+      email
+      username
+      name
+      avatarUrl
+      role
+      status
+    }
+  }
+}
+

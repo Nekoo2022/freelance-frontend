@@ -1,0 +1,4 @@
+mutation PublishGig($gigId: String!) {
+  PublishGig(gigId: $gigId)
+}
+

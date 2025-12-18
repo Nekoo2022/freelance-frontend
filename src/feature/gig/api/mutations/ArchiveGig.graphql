@@ -1,0 +1,4 @@
+mutation ArchiveGig($gigId: String!) {
+  ArchiveGig(gigId: $gigId)
+}
+

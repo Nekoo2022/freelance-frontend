@@ -1,0 +1,4 @@
+mutation RemoveFromFavorites($gigId: String!) {
+  RemoveFromFavorites(gigId: $gigId)
+}
+

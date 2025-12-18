@@ -1,0 +1,4 @@
+mutation AddToFavorites($gigId: String!) {
+  AddToFavorites(gigId: $gigId)
+}
+

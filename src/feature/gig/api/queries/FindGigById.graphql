@@ -1,0 +1,5 @@
+query FindGigById($gigId: String!) {
+  FindGigById(gigId: $gigId) {
+    ...GigFull
+  }
+}

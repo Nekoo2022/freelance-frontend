@@ -1,0 +1,4 @@
+mutation HideGig($gigId: String!) {
+  HideGig(gigId: $gigId)
+}
+
